@@ -8,11 +8,9 @@
 source("mql_functions.R")
 
 datasets <- list(
-  Dataset1 = "../../data/dataset1.csv",   # bank waiting times (Ghitany et al., 2008)
-  Dataset2 = "../../data/dataset2.csv",   # breast cancer survival times (Lee, 1992) -- add file
-  Dataset3 = "../../data/dataset3.csv"    # Karachi annual maximum precipitation -- add file
+  Dataset1 = "../../data/dataset1.csv",   # breast cancer survival times 
 )
-B_gof  <- 999        # bootstrap replicates for GOF p-values and the exponential LRT
+B_gof  <- 1000        # bootstrap replicates for GOF p-values and the exponential LRT
 out_dir <- "../../output/univariate"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 set.seed(20261121)
